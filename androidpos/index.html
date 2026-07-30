@@ -1060,6 +1060,11 @@ A successful key exchange will return <em>Activity.RESULT_OK</em> and a <strong>
 <td>Transaction retrieval reference number of a previous transaction. <strong>MUST</strong> be provided for <em>PREAUTHCOMPLETE</em> and <em>REVERSAL</em> transaction types</td>
 </tr>
 <tr>
+<td>extra</td>
+<td>String</td>
+<td>Custom extra data to be passed on to the POSMON</td>
+</tr>
+<tr>
 <td>transactionReference</td>
 <td>String</td>
 <td>Custom transaction reference used for transaction reconciliation with the processor.</td>
@@ -1072,6 +1077,7 @@ A successful key exchange will return <em>Activity.RESULT_OK</em> and a <strong>
 <span class="w">    </span><span class="nt">&quot;transType&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;PURCHASE&quot;</span><span class="p">,</span><span class="w"></span>
 <span class="w">    </span><span class="nt">&quot;amount&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2.00&quot;</span><span class="p">,</span><span class="w"></span>
 <span class="w">    </span><span class="nt">&quot;print&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;true&quot;</span><span class="p">,</span><span class="w"></span>
+<span class="w">    </span><span class="nt">&quot;extra&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;my echo data&quot;</span><span class="w"></span>
 <span class="w">    </span><span class="nt">&quot;transactionReference&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1234567890ABCDEFJ&quot;</span><span class="w"></span>
 <span class="p">}</span><span class="w"></span>
 </code></pre></div>
